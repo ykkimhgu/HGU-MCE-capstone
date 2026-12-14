@@ -55,6 +55,7 @@ Submit only final versions of softwares
 * Final Presentation PPT/PDF
 
 * Poster PDF/PDF
+* Video (mp4, etc)
 
   
 
